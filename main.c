@@ -9,7 +9,7 @@ int fibo(int n) {
 }
  
 int main(void) {
-    int n;
+    int n;      
    
     // 入力の受け取り
     if (scanf("%d", &n) != 1) {
